@@ -64,12 +64,5 @@ The list values can be ddefined as follows:
 
 It means that  in the datasets, the columns mapped to _Sex_ and to _Material type_ need to be parsed to assign the respective mapped values.
 
-Once the standard files are created, they have to be located in the root folder of the web application. The names are relevant:
+Once the standard files are created, they have to be located in the root folder of the web application. The names are relevant.
 
-
-
-
-
-# Download the open-source code
-
-# User Guide
