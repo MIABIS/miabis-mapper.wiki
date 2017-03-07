@@ -8,6 +8,10 @@ The standard file is a csv file that contains three columns:
 * Attribute: Name of the attribute for a given entity
 * Description: Text describing the attribute
 
+**File name**: Standard.csv
+
+_NOTE: The file name is relevant!_
+
 In our biobank federation example the standard could be defined as follows:
 
 | Entity | Attribute| Description|
@@ -27,7 +31,16 @@ The first Entity in the Standard is **Sample**, which is the fact table in the m
 
 ## List Values File
 
-The list values files is also a csv files. it provides the pre-defined values of attributes to be mapped. 
+The list values file is a csv file that contains two columns:
+
+* Attribute: Name of the attribute that has pre-defined values in any of the entities where the attribute is used
+* Value: Value of the attribute
+
+**File name**: Standard_List_Values.csv
+
+_NOTE: The file name is relevant!_
+
+The list values files provides the pre-defined values of attributes to be mapped. 
 In our exanple, the sample has two attributes that have pre-defined values: _Material type_ and _Sex_ 
 
 The list values can be ddefined as follows:
@@ -50,6 +63,12 @@ The list values can be ddefined as follows:
 |Material type|Urine|
 
 It means that  in the datasets, the columns mapped to _Sex_ and to _Material type_ need to be parsed to assign the respective mapped values.
+
+Once the standard files are created, they have to be located in the root folder of the web application. The names are relevant:
+
+
+
+
 
 # Download the open-source code
 
