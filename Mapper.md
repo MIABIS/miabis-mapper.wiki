@@ -20,35 +20,3 @@ To deal with this problem, the federation project defines the semantic of the fe
 Each biobank uses the Mapper service and provide the federation framework with the results of the mapping.
 The ETL tool of the federation will use the mapper results to harmonize the datasets from each biobank and provide a unified query tool to serach for samples in all the biobanks in the federation.
 
-# How to setup the Mapper service
-
-## Prepare the Standard for the mapping
-
-### Satandard File
-
-The standard file is a csv file that contains three columns:
-
-* Entity: The name of the entity that the data is refering to. The first is the fact table. 
-* Attribute: Name of the attribute for a given entity
-* Description: Text describing the attribute
-
-In our biobank federation example the standard could be defined as follow:
-
-| Entity | Attribute| Description|
-|---|---|---|
-|Sample|Material type|The biospecimen type saved from a biological entity for testing, diagnostic, propagation, treatment or research purposes. Can be several values MIABIS-2.0-14|
-|Sample|Anatomical site|The anatomical position of the body where the solid sample was taken from. MIABIS-44|
-|Sample|Sex|The sex of the study participants. Can be one or more of the following values: Male, Female, Unknown, Undiferrentiated MIABIS-2.0-09|
-|Sample|Disease|ICD-10 code|
-|Sample|Sample Collection ID|Sample Colelction to wwhich the sample belong to|
-|Sample Collection|ID|Sample Collection ID that links the sample to the sample collection|
-|Sample Collection|Name|The name of the sample collection in english|
-|Sample Collection|Contact Information ID|Contact information for the contact person of the sample collection MIABIS-2.0-07 and MIABIS-2.0-23 of the PI|
-|Contact Information|ID|The unique ID of the contact person|
-|Contact Information|Email|Email address of the Contact person|
-
-The first Entity in the Standard is Sample, which is the fact table in the model 
-
-## Download the open-source code
-
-# User Guide
