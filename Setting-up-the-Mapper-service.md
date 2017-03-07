@@ -34,8 +34,22 @@ The list values can be ddefined as follows:
 
 |Attribute|Value|
 |---|---|
-|---|---|
-|---|---|
+|Sex|Male|
+|Sex|Female|
+|Sex|Unknown|
+|Sex|Undifferentiated|
+|Material type|Blood|
+|Material type|DNA|
+|Material type|Immortalized Cell Lines|
+|Material type|Plasma|
+|Material type|Saliva|
+|Material type|Serum|
+|Material type|Tissue (Frozen)|
+|Material type|Tissue (FFPE)|
+|Material type|RNA|
+|Material type|Urine|
+
+It means that  in the datasets, the columns mapped to _Sex _and to _Material type _need to be parsed to assign the mapped values.
 
 # Download the open-source code
 
