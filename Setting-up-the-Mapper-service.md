@@ -31,25 +31,11 @@ The list values files is also a csv files. it provides the pre-defined values of
 In our exanple, the sample has two attributes that have pre-defined values: _Material type_ and _Sex_ 
 
 The list values can be ddefined as follows:
-Entity	Attribute
-Sex	Male
-Sex	Female
-Sex	Unknown
-Sex	Undifferentiated
-Material Type	Blood
-Material Type	DNA
-Material Type	Faeces
-Material Type	Immortalized Cell Lines
-Material Type	Isolated Pathogen
-Material Type	Plasma
-Material Type	RNA
-Material Type	Saliva
-Material Type	Serum
-Material Type	Tissue (Frozen)
-Material Type	Tissue (FFPE)
-Material Type	Urine
-Material Type	Other
 
+|Attribute|Value|
+|---|---|
+|---|---|
+|---|---|
 
 # Download the open-source code
 
