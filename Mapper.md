@@ -22,16 +22,17 @@ The ETL tool of the federation will use the mapper results to harmonize the data
 
 # Who to setup the Mapper service
 
-## Prepare the Standard to map to
+## Prepare the Standard for the mapping
 
 ### Satandard File
+
 The standard file is a csv file that contains three columns:
 
 * Entity: The name of the entity that the data is refering to. The first is the fact table. 
 * Attribute: Name of the attribute for a given entity
-* Description: Text describing the attritube
+* Description: Text describing the attribute
 
-In our biobank federation example:
+In our biobank federation example the standard could be defined as follow:
 
 | Entity | Attribute| Description|
 |---|---|---|
@@ -45,6 +46,8 @@ In our biobank federation example:
 |Sample Collection|Contact Information ID|Contact information for the contact person of the sample collection MIABIS-2.0-07 and MIABIS-2.0-23 of the PI|
 |Contact Information|ID|The unique ID of the contact person|
 |Contact Information|Email|Email address of the Contact person|
+
+The first Entity in the Standard is Sample, which is the fact table in the model 
 
 ## Download the open-source code
 
