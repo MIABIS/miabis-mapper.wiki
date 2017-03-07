@@ -49,7 +49,7 @@ The list values can be ddefined as follows:
 |Material type|RNA|
 |Material type|Urine|
 
-It means that  in the datasets, the columns mapped to _Sex _and to _Material type _need to be parsed to assign the mapped values.
+It means that  in the datasets, the columns mapped to _Sex_ and to _Material type_ need to be parsed to assign the respective mapped values.
 
 # Download the open-source code
 
