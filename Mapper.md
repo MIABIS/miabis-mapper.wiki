@@ -20,7 +20,7 @@ To deal with this problem, the federation project defines the semantic of the fe
 Each biobank uses the Mapper service and provide the federation framework with the results of the mapping.
 The ETL tool of the federation will use the mapper results to harmonize the datasets from each biobank and provide a unified query tool to serach for samples in all the biobanks in the federation.
 
-# Who to setup the Mapper service
+# How to setup the Mapper service
 
 ## Prepare the Standard for the mapping
 
