@@ -10,7 +10,7 @@ The output of the Mapper is a set of files:
 * A JSON file containing all the mapped field values
 
 The Mapper can be used as part of the [software federation framework](https://github.com/MIABIS/) to federate data from heterogeneous data sources.
-The Mapper source-code can be  downloaded [here]([software federation framework](https://github.com/MIABIS/mapper)).
+The Mapper source-code can be  downloaded [here](https://github.com/MIABIS/miabis-mapper).
 
 ### Example Use Case
 
