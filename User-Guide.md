@@ -11,7 +11,10 @@ You can find an example [here](https://github.com/MIABIS/miabis-mapper/wiki/Stan
 In order to map your datasets you need to know the semantic behind the standard:
 
 * 1. Which is the fact Entity?
-The fact or central entity is the first en
+The fact or central entity is the first entity in the list of entities:
+
+https://github.com/MIABIS/wiki-images/blob/master/mapper1.png
+
 * 1. Which are the rest of the entities?
 * 1. Which attribute values can be mapped?
 
