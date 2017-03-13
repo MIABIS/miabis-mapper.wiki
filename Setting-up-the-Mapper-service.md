@@ -70,8 +70,9 @@ Once the standard files are created, they have to be located in the root folder 
 The next step is to download the source code [here](https://github.com/MIABIS/miabis-mapper) and setup the service.
 
 ### Server requirements
-[Apache](https://httpd.apache.org/download.cgi)
-[PHP 5+](http://php.net/downloads.php)
+
+* [Apache](https://httpd.apache.org/download.cgi)
+* [PHP 5+](http://php.net/downloads.php)
 
 ### Setup the service
-Copy the Mapper software into WWW directory
+Copy the Mapper software into Apache "www" directory
