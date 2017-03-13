@@ -4,13 +4,13 @@
 
 The standard file is a csv file that contains three columns:
 
-* Entity: The name of the entity that the data is refering to. The first is the fact table. 
-* Attribute: Name of the attribute for a given entity
-* Description: Text describing the attribute
+* **Entity**: The name of the entity that the data is refering to. The first is the fact table. 
+* **Attribute**: Name of the attribute for a given entity
+* **Description**: Text describing the attribute
 
 **File name**: Standard.csv
 
-_NOTE: The file name is relevant!_
+> _NOTE: The file name is relevant!_
 
 In our biobank federation example the standard could be defined as follows:
 
@@ -38,10 +38,10 @@ The list values file is a csv file that contains two columns:
 
 **File name**: Standard_List_Values.csv
 
-_NOTE: The file name is relevant!_
+> _NOTE: The file name is relevant!_
 
 The list values files provides the pre-defined values of attributes to be mapped. 
-In our exanple, the sample has two attributes that have pre-defined values: _Material type_ and _Sex_ 
+In our example, the sample has two attributes that have pre-defined values: _Material type_ and _Sex_ 
 
 The list values can be ddefined as follows:
 
