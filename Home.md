@@ -21,9 +21,8 @@ Each biobank can provide the requested files but the columns names and values ar
 To deal with this problem, the federation project defines the semantic of the federation and provides a standard in two csv files:
 
 * [Standard.csv](https://github.com/MIABIS/miabis-mapper/wiki/Standard-files#satandard-file)
-* [Standard_List_Values.csv](https://github.com/MIABIS/miabis-mapper/wiki/Setting-up-the-Mapper-service#list-values-file)
+* [Standard_List_Values.csv](https://github.com/MIABIS/miabis-mapper/wiki/Standard-files#list-values-file)
 
 Each biobank uses the _**Mapper**_ service and provides the federation framework with the results of the mapping.
 The [software federation framework](https://github.com/MIABIS/) will use the mapper results to harmonize the datasets from each biobank and will provide an unified query tool to search for samples in all the biobanks in the federation.
-
 
