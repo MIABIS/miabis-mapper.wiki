@@ -66,13 +66,3 @@ It means that  in the datasets, the columns mapped to _Sex_ and to _Material typ
 
 Once the standard files are created, they have to be located in the root folder of the web application. The names are relevant.
 
-## Download the software and setup the service
-The next step is to download the source code [here](https://github.com/MIABIS/miabis-mapper) and setup the service.
-
-### Server requirements
-
-* [Apache](https://httpd.apache.org/download.cgi)
-* [PHP 5+](http://php.net/downloads.php)
-
-### Setup the service
-Copy the Mapper software into Apache "www" directory
