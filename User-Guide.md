@@ -9,9 +9,10 @@ Each file to be mapped contains data from one entity of the standard.
 Find more in this [example](https://github.com/MIABIS/miabis-mapper/wiki#example-use-case).
  
 The application has three main functions:
+
 1. Map attributes
-1. Map attribute values
-1. Save the map
+2. Map attribute values
+3. Save the map
 
 The standard is expressed mainly with two files. One for the entities and attributes per entity and another for the attribute values.
 You can find an example [here](https://github.com/MIABIS/miabis-mapper/wiki/Standard-files).
