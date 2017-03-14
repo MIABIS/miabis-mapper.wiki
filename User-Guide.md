@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Mapper is a generic tool to map different datasets to a pre-established standard. It can be used to implement data interoperability solutions. 
+_**Mapper**_ is a generic tool to map different datasets to a pre-established standard. It can be used to implement data interoperability solutions. 
 The Mapper allows mapping columns and column values from files that contain data to be harmonised.
 Each file to be mapped contains data from one entity of the standard.
 
@@ -10,7 +10,7 @@ Find more in this [example](https://github.com/MIABIS/miabis-mapper/wiki#example
  
 The application has three main functions:
 
-1. Map attributes
+1. Map attributes of entities
 2. Map attribute values
 3. Save the map
 
@@ -19,16 +19,16 @@ You can find an example [here](https://github.com/MIABIS/miabis-mapper/wiki/Stan
 
 ## Get familiar with the standard
 
-In order to map your datasets you need to know the semantic behind the standard:
+In order to map your datasets you need to know the semantic behind the standard.  
 
 ### Which is the fact Entity?
 
-Each entity in the standard corresponds to a data file that contains data to be harmonised. 
-
-The fact or central entity is the first entity in the dropdown list containing the entities.
-For instance, the figure below show a standard for biobank data based in [MIABIS](https://github.com/MIABIS/miabis/wiki) standard. The fact entity is _**Sample**_.  
+Each entity in the standard corresponds to a data file that contains data to be mapped. 
 
 ![](https://github.com/MIABIS/wiki-images/blob/master/mapper1.png)
+
+The **fact entity** or central entity is the first entity in the dropdown list containing the entities.
+For instance, the figure below show a standard for biobank data based in [MIABIS](https://github.com/MIABIS/miabis/wiki) standard. The fact entity is _**Sample**_.  
 
 ### Which are the rest of the entities?
 
