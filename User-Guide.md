@@ -14,18 +14,23 @@ The application has three main functions:
 2. Map attribute values
 3. Save the map
 
+![](https://github.com/MIABIS/wiki-images/blob/master/mapper2.png)
+
 The standard is expressed mainly with two files. One for the entities and attributes per entity and another for the attribute values.
 You can find an example [here](https://github.com/MIABIS/miabis-mapper/wiki/Standard-files).
 
 ## Get familiar with the standard
 
-In order to map your datasets you need to know the semantic behind the standard.  
+In order to map your datasets you need to know the semantic behind the standard. You can download the standard by clicking the button "Download Standard" as in the figure below:
+
+![](https://github.com/MIABIS/wiki-images/blob/master/mapper1.png)
 
 ### Which is the fact Entity?
 
-Each entity in the standard corresponds to a data file that contains data to be mapped. 
+Each entity in the standard corresponds to a data file that contains data to be mapped. In the standard file, the fact entity is the first entity in the columns "Entity".
+In the web interface of the Mapper, the fact entity is the first entity in the entity list:
 
-![](https://github.com/MIABIS/wiki-images/blob/master/mapper1.png)
+![](https://github.com/MIABIS/wiki-images/blob/master/mapper3.png)
 
 The **fact entity** or central entity is the first entity in the dropdown list containing the entities.
 For instance, the figure below show a standard for biobank data based in [MIABIS](https://github.com/MIABIS/miabis/wiki) standard. The fact entity is _**Sample**_.  
