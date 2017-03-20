@@ -52,22 +52,41 @@ In our biobank federation example, the biobanks will expose sample data for shar
 
 To map attributes from one entity (columns in a file):
 
-1. Select the Entity in the Entity list (figure above)
-2. Chose the file containing the data for the selected entity
+1. Select the "Entity" tab
+2. Select the Entity to be mapped in the Entity list (figure above)
+3. Chose the file containing the data for the selected entity
 
 ![](https://github.com/MIABIS/wiki-images/blob/master/mapper4.png)
 
-3. Map attributes by clicking first in the "Standard Attributes" table and then in the "Local Attributes" table. The standard name for the attribute will appear in the third column of the "Local Attributes" table.
+4. Map attributes by clicking first in the "Standard Attributes" table and then in the "Local Attributes" table. The standard name for the attribute will appear in the third column of the "Local Attributes" table.
 
 ![](https://github.com/MIABIS/wiki-images/blob/master/mapper5.png)
 
 Repeat 3 until all possible columns are mapped. 
 
-4. Save the map for the selected entity
+5. Save the map for the selected entity
+
 ![](https://github.com/MIABIS/wiki-images/blob/master/mapper6.png)
 
+> NOTE: Save the map before selecting a new Entity in the dropdown list!
 
 ## Map Attribute Values (column values)
+
+To map attribute values from one entity (columns values):
+
+1. Select the "List Values" tab
+2. Select the list to be mapped in the dropdown list 
+3. Chose the file containing the data for the selected entity. The list values can be separated in different files or be all together in the same file. 
+4. Map attributes by clicking first in the "Standard Attributes" table and then in the "Local Attributes" table. The standard name for the attribute will appear in the third column of the "Local Attributes" table.
+
+![](https://github.com/MIABIS/wiki-images/blob/master/mapper7.png)
+
+Repeat 3 or 4 until all possible values are mapped. 
+
+5. Save the map for the selected entity
+
+![](https://github.com/MIABIS/wiki-images/blob/master/mapper8.png)
+
 
 ## Save the mappings
 
