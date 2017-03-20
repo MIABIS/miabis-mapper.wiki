@@ -2,8 +2,8 @@
 
 * [Introduction](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#introduction)
 * [Get familiar with the standard ](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#get-familiar-with-the-standard)
-* [Which is the fact Entity? ](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#which-is-the-fact-entity)
-* [Which attribute values can be mapped?](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#which-attribute-values-can-be-mapped)
+* * [Which is the fact Entity? ](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#which-is-the-fact-entity)
+* * [Which attribute values can be mapped?](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#which-attribute-values-can-be-mapped)
 * [Identify your datasets](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#identify-your-datasets)
 * [Map Attributes (columns)](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#map-attributes-columns)
 * [Map Attribute Values (column values)](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#map-attribute-values-column-values)
