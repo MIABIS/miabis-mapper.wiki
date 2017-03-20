@@ -27,3 +27,6 @@ Each biobank uses the _**Mapper**_ service and provides the federation framework
 The [software federation framework](https://github.com/MIABIS/) will use the mapper results to harmonize the datasets from each biobank and will provide an unified query tool to search for samples in all the biobanks in the federation.
 
 Please, take a look at the User Guide to learn how to map data to a given standard:
+
+[Mapper User Guide](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide)
+
