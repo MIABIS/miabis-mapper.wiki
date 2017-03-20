@@ -88,6 +88,23 @@ Repeat 3 or 4 until all possible values are mapped.
 ![](https://github.com/MIABIS/wiki-images/blob/master/mapper8.png)
 
 
-## Save the mappings
+## Check the mappings
+
+Once all the entities and values are mapped, you can check the results by selecting the tab "Map Result".
+This tab provides a table for the mapped entities and a table for the mapped values. Both tables can be searched or ordered to facilitate the exploration of the mappings. 
+If a map is wrong, you can double-click in the raw and delete the map for that raw. The map can be corrected by selecting the corresponding tab (Entities or List Values) and correcting and saving again. The new corrections will be reflected in the map results.
+Each table can be clear by clicking "Clear Entity Map" or "Clear List Values Map" accordingly.
+
 
 ## Download the mappings
+
+Once you are satisfied with your mappings, save the results by clicking the button "Save Map Results"
+
+![](https://github.com/MIABIS/wiki-images/blob/master/mapper9.png)
+
+This action will download:
+
+* JSON file with the entities
+* JSON file with the attribute values
+* Several files with the original columns of the mapped files
+
