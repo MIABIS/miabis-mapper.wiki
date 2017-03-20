@@ -8,3 +8,5 @@ The next step is to download the source code [here](https://github.com/MIABIS/mi
 
 ## Setup the service
 Copy the Mapper software into Apache "www" directory
+Upload the standard files in the folder "standard"
+Upload the logos in the folder "logos"
