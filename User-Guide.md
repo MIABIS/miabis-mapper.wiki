@@ -7,7 +7,7 @@
 * [Identify your datasets](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#identify-your-datasets)
 * [Map Attributes (columns)](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#map-attributes-columns)
 * [Map Attribute Values (column values)](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#map-attribute-values-column-values)
-* [Save the mappings](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#save-the-mappings)
+* [Check the mappings](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#check-the-mappings)
 * [Download the mappings](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide#download-the-mappings)
 
 ## Introduction
@@ -117,4 +117,3 @@ This action will download:
 * JSON file with the entities
 * JSON file with the attribute values
 * Several files with the original columns of the mapped files
-
