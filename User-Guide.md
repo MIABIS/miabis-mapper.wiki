@@ -105,6 +105,7 @@ This tab provides a table for the mapped entities and a table for the mapped val
 If a map is wrong, you can double-click in the raw and delete the map for that raw. The map can be corrected by selecting the corresponding tab (Entities or List Values) and correcting and saving again. The new corrections will be reflected in the map results.
 Each table can be clear by clicking "Clear Entity Map" or "Clear List Values Map" accordingly.
 
+![](https://github.com/MIABIS/wiki-images/blob/master/mapper10.png)
 
 ## Download the mappings
 
