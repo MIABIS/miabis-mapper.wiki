@@ -6,7 +6,12 @@ The Mapper is an online service that allows the mapping of datasets to a predefi
 ![](https://github.com/MIABIS/wiki-images/blob/master/star-schema.png)
 
 The aim of this service is to help  to harmonize data from different sources. 
-The output of the Mapper is a set of files:
+
+ **Input:**
+* Standard files for entities-attributes and for attribute values
+* Datasets to be harmonized (csv files with header included)
+
+**Ouput:**
 * One file with the list of columns for each file mapped
 * A JSON file containing all the mapped entities and fields 
 * A JSON file containing all the mapped field values
@@ -24,7 +29,7 @@ To deal with this problem, the federation project defines the semantic of the fe
 * [Standard_List_Values.csv](https://github.com/MIABIS/miabis-mapper/wiki/Standard-files#list-values-file)
 
 Each biobank uses the _**Mapper**_ service and provides the federation framework with the results of the mapping.
-The [software federation framework](https://github.com/MIABIS/) will use the mapper results to harmonize the datasets from each biobank and will provide an unified query tool to search for samples in all the biobanks in the federation.
+The [software federation framework](https://github.com/MIABIS/) will use the mapper results to harmonize the datasets from each biobank and will provide an unified query web interfac to search for samples in all the biobanks in the federation.
 
 Please, take a look at the User Guide to learn how to map data to a given standard:
 
