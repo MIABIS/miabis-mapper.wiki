@@ -1,7 +1,7 @@
 # Welcome to the Mapper wiki!
 
 ## Introduction
-The Mapper is an online service that allows the mapping of datasets to a predefined standard. The standard should be represented following a [star schema](https://en.wikipedia.org/wiki/Star_schema) model with one fact table. 
+The Mapper is an online service that allows the mapping of datasets to a predefined standard. The [standard](https://github.com/MIABIS/miabis-mapper/wiki/Standard-files) should be represented following a [star schema](https://en.wikipedia.org/wiki/Star_schema) model with one fact table. 
 
 ![](https://github.com/MIABIS/wiki-images/blob/master/star-schema.png)
 
