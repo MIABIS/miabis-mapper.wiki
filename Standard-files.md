@@ -29,6 +29,8 @@ In our biobank federation example the standard could be defined as follows:
 
 The first Entity in the Standard is **Sample**, which is the fact table in the model.
 
+> NOTE: It is important to define the attributes that are primary key to other entities
+
 ## List Values File
 
 The list values file is a csv file that contains two columns:
