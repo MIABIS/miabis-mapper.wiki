@@ -31,6 +31,10 @@ To deal with this problem, the federation project defines the semantic of the fe
 Each biobank uses the _**Mapper**_ service and provides the federation framework with the results of the mapping.
 The [software federation framework](https://github.com/MIABIS/) will use the mapper results to harmonize the datasets from each biobank and will provide an unified query web interfac to search for samples in all the biobanks in the federation.
 
+Future improvements:
+* Add tab to select standard. It will allow having a central mapper for several defined standards.
+* Add tab for data transformation. For instance, to transform values from one unit to another (volume, speed, etc.)
+
 Please, take a look at the User Guide to learn how to map data to a given standard:
 
 [Mapper User Guide](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide)
